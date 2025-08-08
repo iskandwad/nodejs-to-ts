@@ -1,15 +1,23 @@
 {
   "name": "js-to-ts",
   "version": "1.0.0",
-  "main": "app.js",
-  "devDependencies": {
-    "typescript": "^5.9.2"
-  },
+  "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iskandwad/nodejs-to-ts.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": ""
+  "bugs": {
+    "url": "https://github.com/iskandwad/nodejs-to-ts/issues"
+  },
+  "homepage": "https://github.com/iskandwad/nodejs-to-ts#readme",
+  "description": "",
+  "devDependencies": {
+    "typescript": "^5.9.2"
+  }
 }
